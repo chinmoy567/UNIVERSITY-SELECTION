@@ -1,6 +1,6 @@
 # Canada: All 19 Programs Ranked for My Profile
 
-Made 2026-11-27. Re-ranked 2026-11-30 (big criteria now cost points). Profile source: `My Profile - Check Eligibility.md`.
+Latest ranking: 2026-11-30. Profile source: `My Profile - Check Eligibility.md`.
 
 **My numbers:** CGPA 3.33/4.00. **Overall about 66%. Last 2 years about 68%.** Both are below 70%. Last 4 semesters GPA about 3.47 (rising). IELTS: not taken (I expect 6.5 to 7.0). Math is weak (Calculus C+, Linear Algebra C+).
 
@@ -10,7 +10,7 @@ Made 2026-11-27. Re-ranked 2026-11-30 (big criteria now cost points). Profile so
 
 ## Are all my programs here? Yes, all 19
 
-The old title said "21". An earlier cleanup (2026-11-27) removed 3 engineering programs. **UCalgary MEng Software was removed by mistake. I restored it on 2026-11-30 (rank 6).** The other 2 removed programs (UAlberta MEng ECE, MUN MASc Computer Eng.) are still out. Tell me if you want them back. 19 program folders exist now, and all 19 are in the table below.
+19 program folders exist and all 19 are in the table below.
 
 | Province | University | Programs | Ranks |
 |---|---|---|---|
@@ -20,26 +20,6 @@ The old title said "21". An earlier cleanup (2026-11-27) removed 3 engineering p
 | New Brunswick | UNB | 2 | 11, 12 |
 | Newfoundland | MUN | 4 | 1, 2, 14, 15 |
 | Nova Scotia | Acadia, Dalhousie, StFX, Cape Breton, Saint Mary's | 1 + 2 + 1 + 1 + 1 = 6 | 13, 4, 7, 10, 9, 3 |
-
----
-
-## What was wrong before
-
-The old order looked mostly at the percentage. It did not count other big criteria (IELTS 7.0, interview, high cost, strict course lists). Now every big criterion costs points.
-
-| Program | Old rank | New rank | Why it moved |
-|---|---|---|---|
-| Saint Mary's CDA | 1 | 3 | Nothing is published, so it looked "safe". But it has a technical interview, a third-party hint of about 70%, and the highest cost in the top group (CAD 43,368) |
-| MUN MASc Software Eng. | 2 | **1** | Only "second class". IELTS 6.5. No math rule. No interview. Mid cost |
-| MUN Master of Data Science | 6 | **2** | IELTS 6.5, one year, cheap. Only risk is a calculus knowledge rule (no grade) |
-| UCalgary MISP | 4 | 8 | IELTS 7.0 and 6.5 in every band, plus CAD 44,441 |
-| UCalgary MEng Software | not ranked (removed by mistake) | 6 | Restored. 3.0 in last 2 years, IELTS 6.5/6.0, no math rule. Only worry: does my CSE degree count as engineering? |
-| Dalhousie MDI | 3 | 4 | IELTS 7.0 and a 3.0 rule (still fine, but not top 3) |
-| Dalhousie MACSc | 5 | 7 | IELTS 7.0, interview, 3.0 in technical courses |
-| UWinnipeg | 7 | 5 | Official Bangladesh page says 60/100 or 3.0/4.0, and I am above both. IELTS 6.5 |
-| UNB (both) | 8, 9 | 11, 12 | Wants First or Upper Second class if the degree has a class. I am not First Class. IELTS 7.0 |
-| Cape Breton | 11 | 9 | Rule is unclear and depends on conversion (not a clear fail) |
-| StFX | 10 | 10 | 70% is not verified (official page blocked) |
 
 ---
 
@@ -146,4 +126,3 @@ If I want two **different** universities for lowest cost, swap Saint Mary's for 
 | BDT rate | **About 88 BDT per 1 CAD** (rounded to thousands). Web search on 2026-11-27 showed 86 to 90 across snapshots. Not verified. Sources: [Wise](https://wise.com/gb/currency-converter/cad-to-bdt-rate), [Revolut](https://www.revolut.com/en-US/currency-converter/convert-cad-to-bdt-exchange-rate/) |
 | Deadlines | Several show no year on the university page. Confirm before applying |
 | Rank method | My judgment from the files. It is not an official ranking or a guarantee |
-| Stale files | `Alberta.md` still lists University of Alberta (folder removed). `Canada - Easy Comparison and Verification.md` and `Canada - September 2027 Deadlines.md` have old "chance" numbers. Use this file instead |
