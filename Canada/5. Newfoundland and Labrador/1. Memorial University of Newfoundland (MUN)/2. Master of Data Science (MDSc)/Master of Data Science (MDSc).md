@@ -243,3 +243,28 @@ Source: https://www.mun.ca/science/graduate-students/interdisciplinary-graduate-
 - https://www.mun.ca/science/graduate-students/interdisciplinary-graduate-programs/data-science-program/admission/ (checked 2026-11-27)
 - https://www.mun.ca/science/graduate-students/interdisciplinary-graduate-programs/data-science-program/expenses-and-fees/ (checked 2026-11-27)
 - Exchange rate (third-party, approximate): https://wise.com/us/currency-converter/cad-to-bdt-rate (2026-11-27)
+
+---
+
+## Math check with my real grades (2026-11-30)
+
+**Answer: Yes, I can apply. No page sets a minimum grade for calculus, statistics or programming.**
+
+| Rule (official) | My profile | Result |
+|---|---|---|
+| Bachelor's, minimum **second class**, 4 years, relevant area | BSc CSE, CGPA 3.33 (about 66%) | Likely OK. MUN gives no number or conversion. Ask |
+| At least **one college-level course OR equivalent knowledge** in multivariate calculus | MATH 111 (Differential and Integral Calculus, Matrix) C+. MATH 121 (Vector Analysis, Linear Algebra, Fourier) C+. MATH 211 (Diff. Eq., Complex, Laplace) B- | I have the courses. Passing grade counts. **Check my syllabus** shows partial derivatives and multiple integrals. Not verified |
+| Statistical inference | MATH 221 Probability and Statistics **B+** | OK if the syllabus has inference (estimation, tests). Not verified |
+| Programming (R, Python, C, C++, Java) | CSE 121 C/C+, CSE 213 OOP A-, CSE 214 A+, Data Mining A, AI A | OK |
+| Admission is **competitive** | Weak early math may hurt in ranking | Unknown. MUN publishes no admitted GPA |
+| 3 online non-credit bridge courses before Fall | Needed after admission | Titles seen on a search result: DSCI 5001 (inference), 5002 (Python/R), 5003 (linear algebra for regression). The current calendar may list them as inactive. Ask MUN |
+
+**Sources (checked 2026-11-30):**
+- [Admission page, updated Aug 28, 2026](https://www.mun.ca/science/graduate-students/interdisciplinary-graduate-programs/data-science-program/admission/)
+- [FAQ, updated Aug 28, 2026](https://www.mun.ca/science/graduate-students/interdisciplinary-graduate-programs/data-science-program/frequently-asked-questions/)
+- [Become a Graduate Student page, updated Oct 27, 2026](https://www.mun.ca/become/graduate/programs-and-courses/data-science/)
+- [Calendar 16.1](https://www.mun.ca/university-calendar/school-of-graduate-studies/school-of-graduate-studies/16/1) (read through a summary, not word for word)
+
+**Not found:** minimum grade for calculus, whether "equivalent knowledge" replaces a course, how to prove it, seats, admitted GPA, any Bangladesh rule. Reddit and Facebook could not be searched by my tools. Web search found no admit or reject reports from Bangladeshi applicants.
+
+**Email to send** (School of Graduate Studies, sgs@mun.ca, or the Data Science program chair): "BAIUST CSE, CGPA 3.33/4.00. Calculus (C+), Vector Analysis (C+), Probability and Statistics (B+). Do these meet the multivariate calculus and statistical inference rule? Is there a minimum grade? What second-class cut-off do you use for BAIUST?"
