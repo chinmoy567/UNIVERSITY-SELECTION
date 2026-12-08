@@ -1,6 +1,6 @@
 # Canada: All 19 Programs Ranked for My Profile
 
-Latest ranking: 2026-11-30. Profile source: `My Profile - Check Eligibility.md`.
+Latest ranking: 2026-12-08 (corrected after verification against the program files; see "Corrections" at the end). Profile source: `My Profile - Check Eligibility.md`.
 
 **My numbers:** CGPA 3.33/4.00. **Overall about 66%. Last 2 years about 68%.** Both are below 70%. Last 4 semesters GPA about 3.47 (rising). IELTS: not taken (I expect 6.5 to 7.0). Math is weak (Calculus C+, Linear Algebra C+).
 
@@ -14,12 +14,12 @@ Latest ranking: 2026-11-30. Profile source: `My Profile - Check Eligibility.md`.
 
 | Province | University | Programs | Ranks |
 |---|---|---|---|
-| Saskatchewan | Regina | 3 | 16, 17, 19 |
-| Manitoba | Winnipeg | 1 | 5 |
-| Alberta | Calgary | 3 | 6, 8, 18 |
-| New Brunswick | UNB | 2 | 11, 12 |
-| Newfoundland | MUN | 4 | 1, 2, 14, 15 |
-| Nova Scotia | Acadia, Dalhousie, StFX, Cape Breton, Saint Mary's | 1 + 2 + 1 + 1 + 1 = 6 | 13, 4, 7, 10, 9, 3 |
+| Saskatchewan | Regina | 3 | 15, 16, 18 |
+| Manitoba | Winnipeg | 1 | 7 |
+| Alberta | Calgary | 3 | 5, 8, 17 |
+| New Brunswick | UNB | 2 | 9, 10 |
+| Newfoundland | MUN | 4 | 1, 2, 12, 14 |
+| Nova Scotia | Acadia, Dalhousie, StFX, Cape Breton, Saint Mary's | 1 + 2 + 1 + 1 + 1 = 6 | 19, 4, 6, 13, 11, 3 |
 
 ---
 
@@ -55,40 +55,40 @@ Latest ranking: 2026-11-30. Profile source: `My Profile - Check Eligibility.md`.
 
 | Rank | University | Program | A / B / C / D / E = Points | Big criteria I must still check | IELTS | Deadline (intl) | Total cost, whole program (CAD → BDT) |
 |---|---|---|---|---|---|---|---|
-| 1 | MUN | MASc Software Eng. | 1/0/0/0/0 = **1** | "Second class" has no number. Competitive. Must be a CS or related degree | 6.5 | Apr 1 | CAD 29,948 ≈ BDT 2,635,000 |
-| 2 | MUN | Master of Data Science | 1/0/1/0/0 = **2** | Needs multivariate calculus knowledge (my Calculus is C+, but no grade is asked) | 6.5 | **Jan 15** (about 6 weeks away) | CAD 26,936 (1 yr) ≈ BDT 2,370,000 |
-| 3 | Saint Mary's | MSc Computing & Data Analytics | 1/0/0/0/1 = **2** | Technical interview. Grade rule is not published (a third party says about 70%). Highest cost in this tier | 6.5/6.0 | May 1, 2027 | CAD 43,368 ≈ BDT 3,816,000 |
+| 1 | MUN | MASc Software Eng. | 1/0/0/0/0 = **1** | "Second class" has no number. Competitive. Must be a CS or related degree. Source file rates it "RISKY" on the math check | 6.5 | Apr 1 | CAD 29,948 ≈ BDT 2,635,000 |
+| 2 | MUN | Master of Data Science | 1/0/1/0/0 = **2** | Needs multivariate calculus knowledge (my Calculus is C+, but no grade is asked) | 6.5 | **Jan 15** (about 5 weeks away) | CAD 26,936 (1 yr) ≈ BDT 2,370,000 |
+| 3 | Saint Mary's | MSc Computing & Data Analytics | 1/0/0/0/1 = **2** | Technical interview. Grade rule is not published (a third party says about 70%). Source file rates it "reach". Cost is an estimate (4th term not confirmed). Highest cost in this tier | 6.5/6.0 | May 1, 2027 | CAD 43,368 (estimate) ≈ BDT 3,816,000 |
 
-### Tier 2: Possible, but with big side criteria (3 to 4 points)
+### Tier 2: Possible, but with big side criteria (3 to 5 points)
 
 | Rank | University | Program | A / B / C / D / E = Points | Big criteria I must still check | IELTS | Deadline (intl) | Total cost, whole program (CAD → BDT) |
 |---|---|---|---|---|---|---|---|
-| 4 | Dalhousie | Master of Digital Innovation (MDI) | 1/1/0/1/0 = **3** | 3.0 (B) in last 60 credits ⚠️. IELTS 7.0. One third party says 73% | 7.0 | Apr 1 | About CAD 39,151 ≈ BDT 3,445,000 |
-| 5 | UWinnipeg | MSc Applied CS & Society | 1/0/2/0/0 = **3** | Official Bangladesh page: 60/100 or 3.0/4.0 (I pass). Program page says 3.0 on 4.5 (≈67%) ⚠️. Needs 3.0 pooled in computing + math + stats (my math alone 2.75 to 2.92) | 6.5 | Feb 1 | About CAD 40,333 ≈ BDT 3,549,000 |
-| 6 | UCalgary | MEng Software (Electrical & Computer Eng. dept) | 1/1/0/0/1 = **3** | 3.0/4.0 in last 2 years ⚠️ (I pass by GPA). No math rule. Unclear if my CSE degree counts as "engineering or equivalent". Cost is a range, not verified. Course-based, no thesis | 6.5/6.0 | Apr 1 | CAD 41,487 (10 courses) to 53,933 (13 courses) ≈ BDT 3,676,000 to 4,779,000 |
-| 7 | Dalhousie | Applied CS (MACSc) | 1/1/0/1/1 = **4** | 3.0 (4.3 scale) in technical courses ⚠️. Screens last 2 years. Mandatory interview. IELTS 7.0 | 7.0 | Apr 1 | About CAD 17,938 ≈ BDT 1,579,000 |
-| 8 | UCalgary | Info Security & Privacy (MISP) | 1/1/0/2/0 = **4** | 3.0/4.0 in last 60 units ⚠️. IELTS 7.0 and 6.5 in every band. Needs programming, algorithms, OS or networks | 7.0/6.5 | Mar 1, 2027 | CAD 44,441 ≈ BDT 3,911,000 |
+| 4 | Dalhousie | Master of Digital Innovation (MDI) | 1/1/0/1/0 = **3** | 3.0 (B) in last 60 credits ⚠️. IELTS 7.0. One third party says 73% | 7.0 | Apr 1 | About CAD 39,151 (16-month estimate) ≈ BDT 3,445,000 |
+| 5 | UCalgary | MEng Software (Electrical & Computer Eng. dept) | 1/1/0/0/1 = **3** | 3.0/4.0 in last 2 years ⚠️ (I pass by GPA). No math rule. Unclear if my CSE degree counts as "engineering or equivalent". Intake: Apr 1 applies to software-engineering background; a non-SE background may fall under Dec 1 (May intake). Cost is a range, not verified. Course-based, no thesis | 6.5/6.0 | Apr 1 (confirm; Dec 1 possible) | CAD 41,487 (10 courses) to 53,933 (13 courses) ≈ BDT 3,651,000 to 4,746,000 |
+| 6 | Dalhousie | Applied CS (MACSc) | 1/1/0/1/1 = **4** | 3.0 (4.3 scale) in technical courses ⚠️. Screens last 2 years. Mandatory interview. IELTS 7.0. Cost includes the international tuition rate, 16-month estimate | 7.0 | Apr 1 | About CAD 30,500 (16 months, my estimate) ≈ BDT 2,684,000 |
+| 7 | UWinnipeg | MSc Applied CS & Society | 1/1/2/0/0 = **4** | Official Bangladesh page: 60/100 or 3.0/4.0 (I pass). Program page says 3.0 on 4.5 (≈67%) ⚠️. Needs 3.0 pooled in computing + math + stats (my math alone 2.75 to 2.92) | 6.5 | Feb 1 | About CAD 40,333 ≈ BDT 3,549,000 |
+| 8 | UCalgary | Info Security & Privacy (MISP) | 1/1/0/2/1 = **5** | 3.0/4.0 in last 60 units ⚠️. IELTS 7.0 and 6.5 in every band. Strict prerequisite list (programming, algorithms, OS or networks) (+1) | 7.0/6.5 | Mar 1, 2027 | CAD 44,441 (tuition only) ≈ BDT 3,911,000 |
 
 ### Tier 3: Leaning fail (a score of 2 in check A or B)
 
 | Rank | University | Program | A / B / C / D / E = Points | Big criteria | IELTS | Deadline (intl) | Total cost, whole program (CAD → BDT) |
 |---|---|---|---|---|---|---|---|
-| 9 | Cape Breton | AI & Business Analytics (MAIBA) | 1/2/0/0/0 = **3** | Says 3.0 = **73–76%** in last 60 credits. Depends on conversion. Stats rule OK | 6.5/6.0 | May 15, 2027 | CAD 35,195 ≈ BDT 3,097,000 |
-| 10 | StFX | Applied CS (MACS) | 2/0/0/0/1 = **3** | Search summary says **70%**. Official page blocked. Treat as fail until StFX replies (macs@stfx.ca) | 6.5/6.0 | May 1 | CAD 40,176 ≈ BDT 3,535,000 |
-| 11 | UNB | Master of CS by Coursework (MCSC) | 2/0/0/2/0 = **4** | "B" or "B+" (pages conflict). First or Upper Second if classed (I am not First Class) | 7.0, 7.0 in writing | Feb 28 | CAD 18,740+ ≈ BDT 1,649,000+ |
-| 12 | UNB | Master of Applied Cybersecurity (MACSec) | 2/0/0/1/1 = **4** | "B average". First or Upper Second if classed. Strict background list (OS, architecture, algorithms) | 7.0 | Feb 28 | CAD 30,740 ≈ BDT 2,705,000 |
-| 13 | Acadia | MSc CS (course/project) | 1/2/2/2/0 = **7** | 70% (B-) in last 2 years or major courses. 9 courses at B- incl. Calculus I (mine C+). Pages conflict | 7.0/6.5 | Apr 1 | CAD 39,814 ≈ BDT 3,504,000 |
+| 9 | UNB | Master of CS by Coursework (MCSC) | 2/0/0/2/0 = **4** | "B" or "B+" (pages conflict). First or Upper Second if classed (I am not First Class) | 7.0, 7.0 in writing | Feb 28 | CAD 18,740+ ≈ BDT 1,649,000+ |
+| 10 | UNB | Master of Applied Cybersecurity (MACSec) | 2/0/0/1/1 = **4** | "B average". First or Upper Second if classed. Strict background list (OS, architecture, algorithms) | 7.0 | Feb 28 | CAD 30,740 ≈ BDT 2,705,000 |
+| 11 | Cape Breton | AI & Business Analytics (MAIBA) | 2/2/0/0/0 = **4** | Says 3.0 = **73–76%**, or B in the final 60 credits. The published bar conflicts with the B alternative, so A = 2. Last-2-years rule B = 2. Statistics course at 70%+ needed | 6.5/6.0 | May 15, 2027 | CAD 35,195 ≈ BDT 3,097,000 |
 
 ### Tier 4: Clear fail (a score of 3)
 
 | Rank | University | Program | A / B / C / D / E = Points | Big criteria | IELTS | Deadline (intl) | Total cost, whole program (CAD → BDT) |
 |---|---|---|---|---|---|---|---|
-| 14 | MUN | MSc CS, course route | 3/0/0/0/0 = **3** | **75%** overall ❌. Only the department head can waive it | 6.5 | Dec 1 | CAD 15,600+ ≈ BDT 1,373,000+ |
-| 15 | MUN | Master of AI | 3/0/1/0/0 = **4** | **75% / Upper Second** ❌. Needs vector calculus | 6.5 | Dec 1 | CAD 29,948 ≈ BDT 2,635,000 |
-| 16 | Regina | MEng Software Systems (Project) | 3/3/0/0/0 = **6** | **70%** ❌. Exception: **75%** in last 2 years ❌ | 6.5/6.0 | Jan 31 | CAD 26,935 ≈ BDT 2,370,000 |
-| 17 | Regina | MSc CS, course-based | 3/0/0/0/3 = **6** | **70% overall, 75% CS** ❌. Admission suspended | 6.5 | Feb 15 | CAD 26,171 ≈ BDT 2,303,000 |
-| 18 | UCalgary | Data Science & Analytics (MDSA) | 1/1/3/2/0 = **7** | **Math:** Calculus and Linear Algebra need B (mine C+) ❌. Highest cost | 7.0/6.5 | Mar 1, 2027 | CAD 47,453 ≈ BDT 4,176,000 |
-| 19 | Regina | MSc CS, project route | 3/0/0/0/5 = **8** | **70% overall, 75% CS** ❌. Suspended (+3). Needs a supervisor (+2) | 6.5 | Feb 15 | CAD 19,406 ≈ BDT 1,708,000 |
+| 12 | MUN | MSc CS, course route | 3/0/0/0/0 = **3** | **75%** overall ❌. Only the department head can waive it | 6.5 | Dec 1 | CAD 15,600+ ≈ BDT 1,373,000+ |
+| 13 | StFX | Applied CS (MACS) | 3/0/0/0/0 = **3** | **70%** minimum ❌ (official program page and MACS FAQ, read 2026-11-27). Above my 66%. Cost is 2 years × official 2026-27 total (my arithmetic) | 6.5/6.0 | May 1 | CAD 40,176 (my arithmetic) ≈ BDT 3,535,000 |
+| 14 | MUN | Master of AI | 3/0/1/1/0 = **5** | **75% / Upper Second** ❌. Needs vector calculus. Calendar 11.1 says MAI uses the higher English tier (IELTS 7.0) | 7.0 (higher tier per calendar; apply page says 6.5) | Dec 1 | CAD 29,948 ≈ BDT 2,635,000 |
+| 15 | Regina | MEng Software Systems (Project) | 3/3/0/0/0 = **6** | **70%** ❌. Exception: **75%** in last 2 years ❌ | 6.5/6.0 | Jan 31 | CAD 26,935 ≈ BDT 2,370,000 |
+| 16 | Regina | MSc CS, course-based | 3/0/0/0/3 = **6** | **70% overall, 75% CS** ❌. Admission suspended. Cost uses the newer schedule (CAD 5,387 per term) | 6.5 | Feb 15 | CAD 26,935 ≈ BDT 2,370,000 |
+| 17 | UCalgary | Data Science & Analytics (MDSA) | 1/1/3/2/1 = **8** | **Math:** Calculus and Linear Algebra need B (mine C+) ❌. Strict course list (+1). Highest cost | 7.0/6.5 | Mar 1, 2027 | CAD 47,453 ≈ BDT 4,176,000 |
+| 18 | Regina | MSc CS, project route | 3/0/0/0/5 = **8** | **70% overall, 75% CS** ❌. Suspended (+3). Needs a supervisor (+2). Cost unverified: old rate CAD 19,406; newer schedule may give about CAD 26,935 | 6.5 | Feb 15 | CAD 19,406 (old rate, verify) ≈ BDT 1,708,000 |
+| 19 | Acadia | MSc CS (course/project) | 3/3/3/2/0 = **11** | **70%** published in last 2 years or major courses ❌. **Needs B- (70%) in Calculus I (mine C+)** ❌. Math check says FAIL. 2-year cost rate is unverified | 7.0/6.5 | Apr 1 | CAD 39,814 (2-year rate, unverified) ≈ BDT 3,504,000 |
 
 ---
 
@@ -96,11 +96,11 @@ Latest ranking: 2026-11-30. Profile source: `My Profile - Check Eligibility.md`.
 
 | Choice | Program | Reason |
 |---|---|---|
-| **1st** | MUN MASc Software Engineering (rank 1) | Fewest big criteria. IELTS 6.5. No math rule. No interview. CAD 29,948 |
-| **2nd** | Saint Mary's MSc Computing & Data Analytics (rank 3) | Different university, so less risk. Paid internship. But it has an interview and costs more. |
+| **1st** | MUN MASc Software Engineering (rank 1) | Fewest big criteria. IELTS 6.5. No math rule. No interview. CAD 29,948. (Source file still rates it "RISKY" on the math check) |
+| **2nd** | Saint Mary's MSc Computing & Data Analytics (rank 3) | Different university, so less risk. Paid internship. But it has an interview and costs more. (Source file rates it "reach") |
 | **Cheap add-on** | MUN Master of Data Science (rank 2) | Same university as 1st, so I can add it with a second application. One year, CAD 26,936. **Deadline Jan 15**, so decide soon |
 
-If I want two **different** universities for lowest cost, swap Saint Mary's for Winnipeg (rank 5). Its deadline is Feb 1.
+If I want two **different** universities for lowest cost, swap Saint Mary's for Winnipeg (rank 7). Its deadline is Feb 1.
 
 **Do not spend money on Tier 3 and Tier 4.** They publish a bar I do not meet, or the pages are unclear.
 
@@ -110,7 +110,7 @@ If I want two **different** universities for lowest cost, swap Saint Mary's for 
 
 - Email each university: "How is BAIUST 3.33/4.00 converted to your scale and to percent?" (MUN, Saint Mary's, Winnipeg first).
 - **Book IELTS now.** MDSc (Jan 15) and Winnipeg (Feb 1) need the result in the application. Aim for 7.0 to keep Tier 2 open.
-- Ask StFX only if I want to try the 70% program. The answer decides it.
+- StFX is now Tier 4 (official 70% bar). No need to ask unless I want to test the rule.
 - Get the capstone (6 credits, A+) added to the portal. Get the official transcript.
 - Ask BAIUST for the official grading scale letter (marks, letter, grade point).
 
@@ -126,3 +126,21 @@ If I want two **different** universities for lowest cost, swap Saint Mary's for 
 | BDT rate | **About 88 BDT per 1 CAD** (rounded to thousands). Web search on 2026-11-27 showed 86 to 90 across snapshots. Not verified. Sources: [Wise](https://wise.com/gb/currency-converter/cad-to-bdt-rate), [Revolut](https://www.revolut.com/en-US/currency-converter/convert-cad-to-bdt-exchange-rate/) |
 | Deadlines | Several show no year on the university page. Confirm before applying |
 | Rank method | My judgment from the files. It is not an official ranking or a guarantee |
+
+---
+
+## Corrections (2026-12-08)
+
+Checked against the 19 program files. Changes made:
+- **StFX:** official 70% minimum now read → A = 3, moved to Tier 4. Removed "page blocked" +1.
+- **Acadia:** Calculus I must be B- (mine C+) → C = 3. Published 70% → A = 3, B = 3. Moved to Tier 4 (11 points).
+- **MUN MAI:** calendar requires the higher English tier (IELTS 7.0) → D = 1 (5 points).
+- **Dalhousie MACSc:** cost was program fee × 4/3 and left out the CAD 8,079 international tuition. Now about CAD 30,500 (16 months).
+- **Regina MSc course:** cost updated to the newer schedule (CAD 26,935).
+- **Regina MSc project:** cost flagged as unverified (old rate; may be about CAD 26,935).
+- **UCalgary MISP and MDSA:** strict prerequisite lists scored +1 in E, the same as UNB MACSec.
+- **Cape Breton:** A raised from 1 to 2 because the published 3.0 (73–76%) conflicts with the "B in final 60 credits" alternative. B = 2 kept. Stays in Tier 3. This is a judgment call.
+- **Winnipeg:** the 3.0-on-4.5 GPA rule scored as B = 1.
+- **UCalgary MEng:** BDT figures corrected to the stated 88 rate; a deadline caveat (Dec 1) added.
+- **Ranks renumbered** after the changes. Tier 2 header changed to 3–5 points.
+- Judgment calls to confirm: Cape Breton A = 2, and Regina project cost.
