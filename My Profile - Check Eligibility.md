@@ -1,7 +1,7 @@
 # My Profile — Check Eligibility Here
 
 > **Rule for the user, agents and skills:** Read this file before any eligibility check. Use the numbers below. Do not guess.
-> Last updated: 2026-11-27. Update this file when the result or IELTS changes.
+> Last updated: 2026-12-19 (from the official transcript and BAIUST letters). Update this file when the result or IELTS changes.
 
 ---
 
@@ -16,9 +16,13 @@
 | Bachelor's | BSc in CSE, BAIUST (Bangladesh Army International University of Science and Technology) |
 | Started | Fall-2022 |
 | Last semester finished | Spring-2026 |
-| **CGPA to use** | **3.33 / 4.00** (see section 3) |
+| Degree status | **Completed and awarded.** Completion date: 26 November 2026 |
+| Credits | 154 of 154 |
+| Medium of instruction | English |
+| **CGPA to use** | **3.32 / 4.00** (official, see section 3) |
 | Percentage | **About 66%** (below 70%) |
-| Last 2 years | **About 68%** (below 70%) |
+| Last 2 years GPA | **3.50 / 4.00** (calculated, credit-weighted) |
+| Last 2 years % | **About 68%** (my figure) |
 | Class | **Not First Class** (First Class = 3.75+) |
 | IELTS | **Not taken yet** (see section 2) |
 | Programs to apply | About 2 |
@@ -32,11 +36,14 @@
 | Official IELTS score | **None. Not taken yet.** |
 | My own estimate | I can easily get **6.5 to 7.0 overall** |
 | Is it a problem? | No. I will take the test when needed. |
+| Medium of Instruction certificate | **Yes, I have it** (BAIUST, Ref. 003/CoE/00506) |
 
 **How to use this:**
 - Do **not** write "IELTS: 6.5" as a real score. It is an estimate only.
 - For each program, check the IELTS minimum. Then write: "Need X. I expect 6.5–7.0. Likely OK" or "Risk: needs 7.0+ in each band".
 - Programs that need **7.5 or more** → flag as risk.
+- Some universities may waive IELTS with a Medium of Instruction certificate. **Do not assume this.** Check each official page.
+- ⚠️ The certificate is dated **06 Oct 2026**, before the 26 November 2026 completion date. It already says the degree was awarded. Ask BAIUST to confirm or fix the date before sending it.
 - Some programs need an official score at application time. Flag these. I must book the test early.
 
 ---
@@ -45,88 +52,77 @@
 
 | Item | Value |
 |---|---|
-| Official portal CGPA now | **3.29** for **148 credits** |
-| Missing course | **6-credit capstone/final project** — not yet added to the portal |
-| Grade in that course | **A+** (told by me, not yet on portal) |
-| **Real CGPA after update** | **3.33 / 4.00** (my figure) |
-| Total credits after update | About 154 |
-| Source | Portal screenshots in `g:\dump\UG RESULT.pdf` (checked 2026-11-25) |
+| **Official CGPA** | **3.32 / 4.00** |
+| Credits earned | **154** |
+| Source | Official transcript TS-1116CS06, issued 08 December 2026 (checked 2026-12-19) |
 
-**Use 3.33 as my CGPA.** Always add this note: "Portal shows 3.29 now. Capstone (6 credits, A+) will be added later."
-
-> **Updated by the student (2026-11-27):** the CGPA is **3.33** after the 6-credit capstone (A+) is added. Earlier note said 3.34; that is replaced. Do not recalculate it. The portal shows 3.29 only because the capstone is not added yet.
+**Use 3.32 as my CGPA.** It replaces the older 3.29 (portal) and 3.33 (my estimate).
 
 ### Percentage
 | Item | Value |
 |---|---|
 | Overall | **About 66%** (my figure) |
 | Last 2 years | **About 68%** (my figure) |
-| Both above 70%? | **No. Both are below 70%.** |
 
-Note: The percentage numbers are my own. Universities and WES-type tools may convert differently. Verify each university's own conversion rule.
+Note: The transcript does **not** show a percentage. These numbers are my own. BAIUST grade bands (section 4A) are for single courses, not an official CGPA-to-percentage rule. Verify each university's own conversion rule.
 
 ---
 
-## 4. Semester Results (from the portal)
+## 4. Semester Results (official transcript)
 
-| Semester | GPA |
-|---|---|
-| Fall-2022 | 3.32 |
-| Spring-2023 | 2.89 |
-| Fall-2023 | 3.04 |
-| Spring-2024 | 3.38 |
-| Fall-2024 | 3.39 |
-| Spring-2025 | 3.43 |
-| Fall-2025 | 3.47 |
-| Spring-2026 | 3.61 |
-| Capstone (6 credits) | A+ (not on portal yet) |
+| Semester | GPA | Credits |
+|---|---|---|
+| Fall-2022 | 3.32 | 18.00 |
+| Spring-2023 | 2.89 | 21.00 |
+| Fall-2023 | 3.04 | 20.00 |
+| Spring-2024 | 3.38 | 19.00 |
+| Fall-2024 | 3.39 | 20.50 |
+| Spring-2025 | 3.43 | 20.50 |
+| Fall-2025 | 3.53 | 17.00 |
+| Spring-2026 | 3.69 | 18.00 |
+| **Total** | **CGPA 3.32** | **154.00** |
 
 ### Trend
 - First 2 years: lower (2.89 to 3.38).
-- **Last 2 years: steadily rising** (3.39 → 3.43 → 3.47 → 3.61).
-- Simple average of the last 4 semesters: **about 3.47** (estimate, not credit-weighted).
+- **Last 2 years: steadily rising** (3.39 → 3.43 → 3.53 → 3.69).
+- Last 4 semesters, credit-weighted: **3.50** (my calculation from the table, not printed on the transcript).
 - Use this when a program looks at "last 2 years" or "upward trend". Say it is a strength.
 
 ### Strong subjects (A or A+ in many)
-AI, Machine Learning, Data Mining, Digital Image Processing, Software Engineering and Design Patterns, Database, Operating Systems, Algorithms, Compiler Design, Computer Networks, Cyber Security, Integrated Design Project.
+Capstone Project, AI, Data Mining, Digital Image Processing, Software Engineering and Design Patterns, Algorithms, Computer Architecture, Compiler Design, Integrated Design Project.
 
 ### Weak subjects (C range)
-Math I, Math II, Structured Programming (first year). Basic Physics/Chemistry-type courses were mixed.
+Math I, Math II, Structured Programming, Finance and Investment, Operating System (theory), Database Management System (theory).
 
 ---
 
-## 4A. BAIUST Grading System (Official Rules)
+## 4A. BAIUST Grading System (Official)
 
-Source: [BAIUST General Policy](https://baiust.ac.bd/general-policy/) — checked 2026-11-25.
+Source: BAIUST letter "Graduation Requirement and Grading System", Ref. 003/CoE/00508, dated 06 December 2026. Same table is printed with the transcript. Checked 2026-12-19.
+
+| Marks | Grade | Points |
+|---|---|---|
+| 80% and above | A+ | 4.00 |
+| 75% to below 80% | A | 3.75 |
+| 70% to below 75% | A- | 3.50 |
+| 65% to below 70% | B+ | 3.25 |
+| 60% to below 65% | B | 3.00 |
+| 55% to below 60% | B- | 2.75 |
+| 50% to below 55% | C+ | 2.50 |
+| 45% to below 50% | C | 2.25 |
+| 40% to below 45% | D | 2.00 |
+| Below 40% | F | 0.00 |
 
 | Item | Rule |
 |---|---|
-| Scale | 4.00 scale |
-| Honours | Overall CGPA **3.75 or more** |
-| Gold Medal | CGPA 4.00 at the end, or first in department with at least 3.8 |
-| Withdrawal from program | CGPA below **2.25** in two levels in a row |
-| Improvement exam | Allowed if grade is **B or below**. Once per course. Better grade counts for GPA. Max 6 courses in 4 years. |
-| Referred exam | Fail up to 2 theory courses in a term → promoted, can sit referred exam |
-| Repeat term | Fail 3 or more theory courses → repeat the term |
-| Time limit | Finish within 7 years |
-| Grades seen on my portal | A+, A, A-, B+, B, B-, C+, C (plus P = passed with regular exam) |
-
-### Not verified
-| Item | Status |
-|---|---|
-| Marks range for each letter (e.g. 80–100 = A+) | **Not verified.** Not on the BAIUST pages I checked. |
-| Grade points for each letter (e.g. A+ = 4.00, B+ = 3.25) | **Not verified.** Same reason. |
-| Pass mark per course | **Not verified.** |
-| CGPA-to-percentage rule | **Not verified.** BAIUST does not publish one on these pages. |
-
-**Pages checked with no grading table:** General Policy, Bulletin, Controller of Examination, Prospectus page.
-**Where it may be:** the BAIUST Prospectus 2025 PDF (Google Drive) or the Bulletin PDFs. Also ask the Controller of Examination for an official grading-scale letter. Many Canadian universities ask for this scale with the transcript.
-
-> For comparison only (not BAIUST): most Bangladesh universities use A+ = 4.00 (80–100). Do not treat this as BAIUST's scale.
+| Minimum CGPA to graduate | 2.25 / 4.00 |
+| CGPA formula | Sum of (credits × grade points) ÷ total credits earned |
+| Honours | CGPA 3.75 or more ([General Policy](https://baiust.ac.bd/general-policy/), checked 2026-11-25) |
+| CGPA-to-percentage rule | **Not verified.** Not in the letter. |
 
 ---
 
-## 4B. All Course Results (from the portal, checked 2026-11-25)
+## 4B. All Course Results (official transcript, checked 2026-12-19)
 
 Grades: A+ best. P = passed.
 
@@ -207,9 +203,10 @@ Grades: A+ best. P = passed.
 | CSE 328 | Computer Networks Sessional | 1.50 | A |
 | CSE 329 | Management Information System | 2.00 | A- |
 
-### Fall-2025 (GPA 3.47)
+### Fall-2025 (GPA 3.53)
 | Course | Title | Cr | Grade |
 |---|---|---|---|
+| CSE 401 | Capstone Project (Part-1) | 2.00 | A+ |
 | CSE 411 | Machine Learning | 2.00 | B+ |
 | CSE 412 | Machine Learning Sessional | 1.00 | A- |
 | CSE 413 | Compiler Design and Construction | 3.00 | A |
@@ -218,9 +215,10 @@ Grades: A+ best. P = passed.
 | CSE 429 | Computer and Cyber Security | 3.00 | A- |
 | GED 411 | Business Communications | 3.00 | A- |
 
-### Spring-2026 (GPA 3.61)
+### Spring-2026 (GPA 3.69)
 | Course | Title | Cr | Grade |
 |---|---|---|---|
+| CSE 402 | Capstone Project (Part-2) | 4.00 | A+ |
 | CSE 421 | Artificial Intelligence | 3.00 | A |
 | CSE 422 | Artificial Intelligence Sessional | 1.00 | A- |
 | CSE 441 | Data Mining | 2.00 | A |
@@ -229,11 +227,6 @@ Grades: A+ best. P = passed.
 | CSE 444 | Digital Image Processing Sessional | 1.00 | A |
 | GED 421 | Sociology for Engineers | 2.00 | B+ |
 | GED 423 | Engineering Ethics | 2.00 | B+ |
-
-### Capstone / Final Project (not on portal yet)
-| Course | Cr | Grade |
-|---|---|---|
-| Capstone project | 6.00 | **A+** (told by me) |
 
 ---
 
@@ -263,7 +256,7 @@ Many programs want **B+ or higher (or "B average") in math / stats / discrete ma
 - If a program only needs the courses to exist (no grade limit) → say **OK**.
 - If it asks for a grade in a specific course, check that exact course in the table.
 - Possible fix: take a short online or bridge course in Linear Algebra, Calculus or Statistics and report it, if the program accepts it. Check the program page first.
-- Improvement exam at BAIUST (grade B or below, once per course) may still be possible only for students who have not graduated. Not verified for me.
+- I have graduated, so do not plan on a BAIUST improvement exam.
 
 ---
 
@@ -273,14 +266,14 @@ For every program, show these lines:
 
 | Check | How to answer |
 |---|---|
-| Min CGPA / grade | Compare with **3.33/4.00 (~66%)**. Also compare with **last 2 years ~68%**. |
+| Min CGPA / grade | Compare with **3.32/4.00 (~66%)**. Also compare with **last 2 years GPA 3.50 (~68%)**. |
 | Min percentage 70% | **Fail on overall.** Fail on last 2 years too. Flag clearly. |
 | "B average" / "second-class upper" | Maybe. Check the exact conversion on the official page. |
 | IELTS | Compare with my estimate 6.5–7.0. Say "no official score yet". |
 | Thesis needed | Skip the program. |
-| Official transcript | Warn: portal may show 3.29 until capstone is added. |
+| Official transcript | Official transcript shows 3.32. Ready to use. |
 | Math / stats grade rule (B+, "B average") | Check section 4C. Most of my math is C+ or B-. Flag as risk. |
-| BAIUST grade scale | Letter-to-point table is **Not verified** (section 4A). Ask for an official scale letter if needed. |
+| BAIUST grade scale | Official letter available (section 4A). |
 
 **Answer format:** Yes / Maybe / No — then one simple reason.
 
@@ -304,12 +297,19 @@ For every program, show these lines:
 
 ---
 
-## 7. Open To-Do
+## 7. Documents I Have
 
-- [ ] Get capstone (6 credits, A+) added to the portal.
-- [ ] Download the updated official transcript showing the real CGPA.
-- [ ] When the portal updates, check it shows 3.33.
+| Document | Date |
+|---|---|
+| Official transcript (TS-1116CS06) | 08 Dec 2026 |
+| Grading system letter (003/CoE/00508) | 06 Dec 2026 |
+| Medium of Instruction certificate (003/CoE/00506) | 06 Oct 2026 (check date) |
+
+---
+
+## 8. Open To-Do
+
+- [ ] Ask BAIUST to check the date on the Medium of Instruction certificate.
 - [ ] Book IELTS early if a chosen program needs an official score at application.
-- [ ] Get BAIUST's official grading scale (marks, letter, grade point). Try the Prospectus 2025 PDF, Bulletin PDFs, or ask the Controller of Examination.
 - [ ] Check each program's math/stats grade rule (B+ risk, see 4C).
 - [ ] Check each university's own rule for converting a 4.0 CGPA to percentage.
