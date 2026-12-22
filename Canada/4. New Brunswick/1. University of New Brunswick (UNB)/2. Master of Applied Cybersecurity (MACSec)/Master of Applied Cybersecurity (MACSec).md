@@ -44,7 +44,7 @@ All money is in CAD. Official links are in the full details below. "Not found" m
 - Documents: official transcripts and degree confirmation, 3 reference letters (at least 2 academic), CV, application form ([OFFICIAL](https://www.unb.ca/gradstudies/programs/computer-science.html), via summarizing fetch). SOP, portfolio: not mentioned. Supervisor: not needed for MACSec. Original vs provisional certificates: Not found.
 - Conflict – verify with the university: the MACSec requirements page does not itself require references (only mentions them as evidence); the CS grad page lists 3.
 
-Do I meet it? Unclear. CGPA 3.33 (about 66%) has no published conversion to UNB's B, and the CS-related degree and prerequisite courses must be confirmed.
+Do I meet it? Unclear. CGPA 3.33 has no published conversion to UNB's B, and the CS-related degree and prerequisite courses must be confirmed.
 
 ## 4. English
 
@@ -110,7 +110,7 @@ Source: [program page](https://www.unb.ca/fredericton/cs/grad/masters/macsec/ind
 ## 9. My decision block
 
 - Status: Suggested: Maybe (your call)
-- Suggested risk: reach (no published conversion for 66%; competitive; prerequisites strict)
+- Suggested risk: reach (no published conversion for my CGPA; competitive; prerequisites strict)
 - Pros: 1-year course-based master's, cybersecurity focus with CIC, GRE not required, PGWP-eligible degree level, flat transparent fees.
 - Cons: about 30,740 CAD tuition and fees in one year, IELTS 7 is high, no co-op, Fall only, strict prerequisite courses, credits not published, CGPA conversion unclear.
 - Admissions contact: [cic@unb.ca](mailto:cic@unb.ca), [csgrad@unb.ca](mailto:csgrad@unb.ca) (program page, OFFICIAL). Dr. Patricia Evans, Director of Graduate Studies, [graduate-csasstdean@unb.ca](mailto:graduate-csasstdean@unb.ca), +1-506-453-4566 ([OFFICIAL](https://www.unb.ca/gradstudies/programs/computer-science.html)).

@@ -44,7 +44,7 @@ Last checked: 2026-11-22. Labels: OFFICIAL = university or government site; THIR
 - Supervisor: required for project route (OFFICIAL).
 - GRE: not required. Recommendation letters: confidential, number not stated. Letter of intent, transcripts, WES report for international applicants (OFFICIAL).
 - Work experience, CV, portfolio, original vs provisional certificates, average admitted GPA: Not found / not published.
-- Do I meet it? No. CGPA 3.33 (about 66%) is below the 70% overall minimum; CS average unknown (75% needed) and the route may be suspended.
+- Do I meet it? Unclear. 70% overall and 75% CS average are needed and not confirmed for my grades; the route may be suspended.
 
 ## 4. English
 
@@ -105,10 +105,10 @@ Only the Fall (September) intake is shown here. Other intakes were removed.
 
 ## 9. My decision block
 
-- Suggested: Rejected (your call) (below 70% minimum and admission possibly suspended)
+- Suggested: Rejected (your call) (70% minimum not confirmed and admission possibly suspended)
 - Suggested risk: Reach
 - Pros: 2-year MSc, GRE not required, optional co-op, moderate fees (about 3,881 per 6-credit term).
-- Cons: 66% below 70% (and CS 75%), supervisor required, project route listed as suspended, no PhD pathway, deposit and health insurance unclear.
+- Cons: 70% overall (and CS 75%) not confirmed, supervisor required, project route listed as suspended, no PhD pathway, deposit and health insurance unclear.
 - Admissions contact: [grad.science@uregina.ca](mailto:grad.science@uregina.ca), [CS@uregina.ca](mailto:CS@uregina.ca), [CSGrad.Coord@uregina.ca](mailto:CSGrad.Coord@uregina.ca) (OFFICIAL)
 
 ## Conflicts / missing

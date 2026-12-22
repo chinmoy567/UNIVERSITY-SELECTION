@@ -45,7 +45,7 @@ Last checked: 2026-11-22. Labels: OFFICIAL = university/government site; THIRD-P
 - SOP, CV, portfolio, work experience, prerequisite courses, supervisor (none for course route), average admitted GPA: Not found / not published.
 - Funding: none for course-route students ([program page](https://www.mun.ca/computerscience/graduate-students/graduate-programs/msc-course-route/), OFFICIAL).
 
-**Do I meet it? No** on the published 75% minimum (CGPA 3.33 is about 66%). Unclear only if the Head of Department waives it or a WES-style conversion lifts the grade; also the degree must be in CS/Computer Engineering. Unclear on field match.
+**Do I meet it? Unclear, likely No.** The published minimum is 75%; conversion of CGPA 3.33 is not confirmed. The Head of Department may waive it; also the degree must be in CS/Computer Engineering. Unclear on field match.
 
 ## 4. English
 
@@ -123,7 +123,7 @@ Winter start swaps the order. The page also shows a 5th term (2 COMP + 1 electiv
 - Status: Suggested: Rejected unless the 75% rule can be waived (your call)
 - Suggested risk: reach
 - Pros: course-based with a paid co-op option, 16 months, no GRE required, flat CAD 15,600 tuition, St. John's lower cost of living, PGWP-eligible degree level.
-- Cons: 66% is below the 75% minimum, CS/CE degree needed, no funding, possible 6,000 admin fee, 65% rule per course, English tier unclear.
+- Cons: 75% minimum likely not met (conversion not confirmed), CS/CE degree needed, no funding, possible 6,000 admin fee, 65% rule per course, English tier unclear.
 - Admissions contact: School of Graduate Studies [gradapply@mun.ca](mailto:gradapply@mun.ca) ([apply page](https://www.mun.ca/become/graduate/apply-to-memorial/), OFFICIAL); department [cs-gradapply@mun.ca](mailto:cs-gradapply@mun.ca) (Unverified, from search result); [request info](https://www.mun.ca/become/graduate/contact/knowmore.php).
 
 ## Conflicts / missing

@@ -44,7 +44,7 @@ All money is in CAD. Official links are in the full details below. "Not found" m
 - Documents: unofficial transcripts and degrees with grade scales, proof of prerequisites, GPA Calculation Worksheet. Original vs provisional certificates: Not found.
 - Average admitted GPA: Not found.
 
-Do I meet it? Unclear. CGPA 3.33 (about 66%) is above 3.00 if BAIUST is a 4.0 scale, but the GPA is judged on the last 60 units with the university's conversion, and the CS prerequisites must be met.
+Do I meet it? Unclear. CGPA 3.33 is above 3.00 if BAIUST is a 4.0 scale, but the GPA is judged on the last 60 units with the university's conversion, and the CS prerequisites must be met.
 
 ## 4. English
 

@@ -42,7 +42,7 @@ All money is in CAD. Official links are in the full details below. "Not found" m
 - General SGS documents: online application, transcripts (upload PDF; degree-completion or anticipated-completion letter accepted), CV, proof of English, two reference letters. [SGS apply page](https://www.mun.ca/become/graduate/apply/) (OFFICIAL, updated 2026-11-19). GRE, work experience, SOP, portfolio for MAI: Not found / not published. Average admitted GPA: Not found.
 - Bangladesh grade equivalence (3.33/4.00 to percentage): Not found. Unverified.
 
-Do I meet it? Unclear, likely No. CGPA 3.33 (about 66%) is below the stated 75% / second-class upper, unless MUN converts the BAIUST scale higher. Ask admissions.
+Do I meet it? Unclear, likely No. The stated minimum is 75% / second-class upper. MUN's conversion of CGPA 3.33 is not published. Ask admissions.
 
 ## 4. English
 
@@ -109,7 +109,7 @@ Only the Fall (September) intake is shown here. Other intakes were removed.
 ## 9. My decision block
 
 - Status: Suggested: Maybe (your call)
-- Risk: Suggested risk: reach (CGPA about 66% vs 75% stated; higher English tier IELTS 7)
+- Risk: Suggested risk: reach (75% stated, conversion not confirmed; higher English tier IELTS 7)
 - Pros: 16-month course-based degree, no supervisor needed, PGWP-eligible degree level, 4-year bachelor's accepted, AI-focused.
 - Cons: total about CAD 29,948 before fees (no funding), 75% minimum above your CGPA, IELTS 7 / TOEFL 92, no co-op, one intake (Dec 1 deadline), credits unpublished.
 - Admissions contact: [sgs@mun.ca](mailto:sgs@mun.ca) (OFFICIAL, SGS apply page). The program page lists only a "Request More Information" form. [cs-gradapply@mun.ca](mailto:cs-gradapply@mun.ca) is Unverified (third-party).

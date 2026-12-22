@@ -42,7 +42,7 @@ All money is in CAD. Official links are in the full details below. "Not found" m
 - GRE: not required (OFFICIAL snippet). Documents: Statement of Intent 250-500 words, CV, reference names and emails (number not found), proof of English. Work experience, supervisor (none, course-based), portfolio, transcript type, average admitted GPA: Not found / not published.
 - Admission is competitive; meeting the minimum is no guarantee.
 
-Do I meet it? No / Unclear. CGPA 3.33 (about 66%) is below the stated 70% minimum; exceptions are not published. Also confirm that your degree has about 12 CS courses. Ask [macs@stfx.ca](mailto:macs@stfx.ca) whether BAIUST 3.33 is converted to a different percentage.
+Do I meet it? Unclear. The stated minimum is 70% and CGPA 3.33 has no official percentage; exceptions are not published. Also confirm that your degree has about 12 CS courses. Ask [macs@stfx.ca](mailto:macs@stfx.ca) whether BAIUST 3.33 is converted to a different percentage.
 
 ## 4. English
 
@@ -104,9 +104,9 @@ Only the Fall (September) intake is shown here. Other intakes were removed.
 ## 9. My decision block
 
 - Status: Suggested: Maybe (your call)
-- Suggested risk: reach (CGPA about 66% is under the 70% minimum)
+- Suggested risk: reach (70% minimum not confirmed for my CGPA)
 - Pros: 2-year course-based professional master's, co-op option, no GRE, PGWP-eligible degree level, tuition appears modest.
-- Cons: below the 70% minimum, needs CS background (about 12 courses), costs and deadline unconfirmed, small program, StFX site blocks automated checks.
+- Cons: 70% minimum not confirmed for my CGPA, needs CS background (about 12 courses), costs and deadline unconfirmed, small program, StFX site blocks automated checks.
 - Admissions contact: [macs@stfx.ca](mailto:macs@stfx.ca) (OFFICIAL snippet); fees: [studentaccounts@stfx.ca](mailto:studentaccounts@stfx.ca) (snippet).
 
 ## Conflicts / missing

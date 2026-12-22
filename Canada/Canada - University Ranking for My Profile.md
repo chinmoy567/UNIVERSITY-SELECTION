@@ -2,7 +2,7 @@
 
 Latest ranking: **2026-12-19**. All 19 programs re-checked on official pages that day. Profile: `My Profile - Check Eligibility.md`.
 
-**My numbers:** CGPA **3.32/4.00** (about 66%). Last 2 years **3.50** (about 68%). Degree completed. IELTS not taken (I expect 6.5 to 7.0). I have a Medium of Instruction (MOI) letter. Math is weak (Calculus C+, Linear Algebra C+).
+**My numbers:** CGPA **3.32/4.00**. Last 2 years **3.50**. Degree completed. IELTS not taken (I expect 6.5 to 7.0). I have a Medium of Instruction (MOI) letter. Math is weak (Calculus C+, Linear Algebra C+).
 
 **Exchange rate:** 1 CAD = 86.38 BDT ([Western Union](https://www.westernunion.com/ca/en/currency-converter/cad-to-bdt-rate.html), 18 December 2026). BDT is rounded. Bank rates differ.
 
@@ -47,7 +47,7 @@ Latest ranking: **2026-12-19**. All 19 programs re-checked on official pages tha
 | 8 | New Brunswick | UNB | Master of Applied Cybersecurity | 🟡 Maybe | Same grade conflict. Strict background courses (OS theory is C+) | 7.0 | Feb 28, 2027 |
 | 9 | Nova Scotia | Dalhousie | Applied Computer Science (MACSc) | 🟡 Maybe | 3.0 in technical courses (not calculated). Mandatory interview | 7.0 | Jan 15 (May) or Apr 1 (Sept), 2027 |
 | 10 | Saskatchewan | Regina | MEng Software Systems (Project) | 🟡 Maybe | Needs 70%, which Regina reads as 2.67/4.00 on WES. WES report required | 6.5/6.0 | Jan 31, 2027 |
-| 11 | Nova Scotia | StFX | Applied Computer Science (MACS) | 🟠 Risky | Minimum average 70%. Mine is about 66%. Site blocked our fetch, so checked by search only | 6.5/6.0 | May 1, 2027 |
+| 11 | Nova Scotia | StFX | Applied Computer Science (MACS) | 🟠 Risky | Minimum average 70%. I have no official percentage. Site blocked our fetch, so checked by search only | 6.5/6.0 | May 1, 2027 |
 | 12 | Alberta | Calgary | MEng Software | 🟠 Risky | Bangladesh page asks First Class. CSE may not count as engineering | 6.5/6.0 | Apr 1 (software background). The Dec 1 route has passed |
 | 13 | Alberta | Calgary | Info Security & Privacy (MISP) | 🟠 Risky | Bangladesh page asks First Class. Course prerequisites look met | 7.0 (6.5 each) | Mar 1, 2027 |
 | 14 | Newfoundland and Labrador | MUN | MSc CS, course route | ❌ No (unless waived) | 75% or upper second. Department head may waive | 6.5 | Dec 1 passed. Late: Mar 15, 2027 |

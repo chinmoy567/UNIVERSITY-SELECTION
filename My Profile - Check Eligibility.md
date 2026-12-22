@@ -20,9 +20,7 @@
 | Credits | 154 of 154 |
 | Medium of instruction | English |
 | **CGPA to use** | **3.32 / 4.00** (official, see section 3) |
-| Percentage | **About 66%** (below 70%) |
 | Last 2 years GPA | **3.50 / 4.00** (calculated, credit-weighted) |
-| Last 2 years % | **About 68%** (my figure) |
 | Class | **Not First Class** (First Class = 3.75+) |
 | IELTS | **Not taken yet** (see section 2) |
 | Programs to apply | About 2 |
@@ -59,12 +57,7 @@
 **Use 3.32 as my CGPA.** It replaces the older 3.29 (portal) and 3.33 (my estimate).
 
 ### Percentage
-| Item | Value |
-|---|---|
-| Overall | **About 66%** (my figure) |
-| Last 2 years | **About 68%** (my figure) |
-
-Note: The transcript does **not** show a percentage. These numbers are my own. BAIUST grade bands (section 4A) are for single courses, not an official CGPA-to-percentage rule. Verify each university's own conversion rule.
+**Do not state a percentage for my CGPA.** The transcript does not show one. BAIUST grade bands (section 4A) are for single courses, not a CGPA-to-percentage rule. Use each university's own conversion rule.
 
 ---
 
@@ -266,8 +259,8 @@ For every program, show these lines:
 
 | Check | How to answer |
 |---|---|
-| Min CGPA / grade | Compare with **3.32/4.00 (~66%)**. Also compare with **last 2 years GPA 3.50 (~68%)**. |
-| Min percentage 70% | **Fail on overall.** Fail on last 2 years too. Flag clearly. |
+| Min CGPA / grade | Compare with **3.32/4.00**. Also compare with **last 2 years GPA 3.50**. |
+| Minimum in percentage (e.g. 70%) | Use the university's own conversion rule. If none is published, write "Not verified" and flag it. |
 | "B average" / "second-class upper" | Maybe. Check the exact conversion on the official page. |
 | IELTS | Compare with my estimate 6.5–7.0. Say "no official score yet". |
 | Thesis needed | Skip the program. |
@@ -281,7 +274,7 @@ For every program, show these lines:
 |---|---|
 | **Yes** | Minimum is 3.0 / 65% / "B-" or lower, and no other blocker |
 | **Maybe** | Minimum is near 3.3–3.5, or last-2-years rule helps, or the grade scale is unclear |
-| **No** | Minimum is 70%+ / 3.5+ / First Class, or a thesis is needed |
+| **No** | Minimum is 3.5+ / First Class on the university's own conversion, or a thesis is needed |
 
 ---
 

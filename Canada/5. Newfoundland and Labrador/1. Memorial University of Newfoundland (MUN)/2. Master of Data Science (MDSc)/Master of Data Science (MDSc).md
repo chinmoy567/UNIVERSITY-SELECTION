@@ -45,7 +45,7 @@ All money is in CAD. Official links are in the full details below. "Not found" m
 - Documents: one transcript (with degree confirmation), resume/CV, proof of English or Medium of Instruction Letter, statement of interest ([Apply to Memorial](https://www.mun.ca/become/graduate/apply-to-memorial/), OFFICIAL). GRE not listed for MDSc. Notarized English translation if transcripts are not in English/French ([calendar 4.1.8](https://www.mun.ca/university-calendar/school-of-graduate-studies/school-of-graduate-studies/4/1), OFFICIAL).
 - Work experience, portfolio, supervisor, original vs provisional certificate, average admitted GPA: Not found / not published.
 
-Do I meet it? Unclear (likely Yes). CGPA 3.33 (about 66%, not First Class) probably counts as second class, but MUN publishes no numeric cut-off and the equivalent for Bangladesh is not stated; also the degree must be in a relevant area with calculus, statistics and programming background.
+Do I meet it? Unclear (likely Yes). CGPA 3.33 (not First Class) probably counts as second class, but MUN publishes no numeric cut-off and the equivalent for Bangladesh is not stated; also the degree must be in a relevant area with calculus, statistics and programming background.
 
 ## 4. English
 
@@ -252,7 +252,7 @@ Source: https://www.mun.ca/science/graduate-students/interdisciplinary-graduate-
 
 | Rule (official) | My profile | Result |
 |---|---|---|
-| Bachelor's, minimum **second class**, 4 years, relevant area | BSc CSE, CGPA 3.33 (about 66%) | Likely OK. MUN gives no number or conversion. Ask |
+| Bachelor's, minimum **second class**, 4 years, relevant area | BSc CSE, CGPA 3.33 | Likely OK. MUN gives no number or conversion. Ask |
 | At least **one college-level course OR equivalent knowledge** in multivariate calculus | MATH 111 (Differential and Integral Calculus, Matrix) C+. MATH 121 (Vector Analysis, Linear Algebra, Fourier) C+. MATH 211 (Diff. Eq., Complex, Laplace) B- | I have the courses. Passing grade counts. **Check my syllabus** shows partial derivatives and multiple integrals. Not verified |
 | Statistical inference | MATH 221 Probability and Statistics **B+** | OK if the syllabus has inference (estimation, tests). Not verified |
 | Programming (R, Python, C, C++, Java) | CSE 121 C/C+, CSE 213 OOP A-, CSE 214 A+, Data Mining A, AI A | OK |

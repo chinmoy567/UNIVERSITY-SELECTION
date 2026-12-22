@@ -9,8 +9,8 @@
 | Subjects | Computer Science (CSC), AI/ML, IT, Software Engineering |
 | Degree type | **Course-based only** (no thesis, no research-based) |
 | CGPA | **3.33 / 4.00** (university scale) |
-| University class | Not First Class (First Class = 3.75+). 3.33 counts as "below 70%" |
-| Percentage | About **66%** |
+| University class | Not First Class (First Class = 3.75+) |
+| Percentage | Do not state one. There is no official conversion for my CGPA |
 | Number of programs | Apply to about **2** universities |
 
 > **Full profile (CGPA, IELTS, semester results):** `My Profile - Check Eligibility.md` in the project root. Agents and skills must read it before any eligibility check.
@@ -23,7 +23,7 @@
 ### Program rules
 - Only course-based, project-based or capstone/internship programs. No thesis route.
 - Skip programs that need a thesis or a research supervisor.
-- Check that a 3.33 CGPA (about 66%) can meet the minimum. Flag programs where it is too low.
+- Check that a 3.33 CGPA can meet the minimum. Flag programs where it is too low.
 
 ---
 

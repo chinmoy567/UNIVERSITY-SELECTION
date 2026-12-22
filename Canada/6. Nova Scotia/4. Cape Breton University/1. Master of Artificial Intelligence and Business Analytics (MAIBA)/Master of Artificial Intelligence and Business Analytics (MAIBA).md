@@ -42,7 +42,7 @@ All money is in CAD. Official links are in the full details below. "Not found" m
 - Exception: applicants who do not meet the criteria may be considered on GMAT and/or professional experience (CV) (same page, OFFICIAL).
 - GRE, references, SOP, portfolio, supervisor, transcript type, average admitted GPA: Not found / not published. Work experience is not required on the page.
 
-Do I meet it? No on the stated minimum (CGPA 3.33 on the BAIUST scale is about 66%, below 73-76%); possible only through the GMAT/professional-experience exception. Statistics course at 70%+ and degree field: Unclear.
+Do I meet it? Unclear. The stated minimum is 73-76% and CGPA 3.33 has no official percentage; if not met, possible through the GMAT/professional-experience exception. Statistics course at 70%+ and degree field: Unclear.
 
 ## 4. English
 
@@ -113,7 +113,7 @@ Core (9 x 3 = 27 credits): MGSC-6251 Data Management and Modeling; MGSC-6263 Adv
 ## 9. My decision block
 
 - Status: Suggested: Maybe (your call)
-- Risk: Suggested risk: reach (CGPA about 66% is under the 73-76% minimum; needs the GMAT/experience exception)
+- Risk: Suggested risk: reach (73-76% minimum not confirmed; may need the GMAT/experience exception)
 - Pros: 16-month program, 4-year bachelor's accepted, internship or project option, master's PGWP rule, 100 CAD application fee, AI and analytics focus.
 - Cons: stated minimum 73-76% not met, statistics course at 70%+ needed, about 35,200 CAD total tuition and fees, deposit and insurance amounts unpublished, no co-op or scholarship found.
 - Admissions contact: [ssobgradstudies@cbu.ca](mailto:ssobgradstudies@cbu.ca) ([program page](https://www.cbu.ca/academics/programs/master-of-artificial-intelligence-and-business-analytics/), OFFICIAL); apply at [cbu.ca/apply](http://cbu.ca/apply).

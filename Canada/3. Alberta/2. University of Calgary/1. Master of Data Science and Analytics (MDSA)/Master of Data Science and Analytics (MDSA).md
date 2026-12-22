@@ -71,7 +71,7 @@ Last checked: 2026-11-22. Labels: OFFICIAL = university or government site; THIR
 - Not required per program page: GRE, reference letters, work samples. SOP, CV, portfolio, supervisor, work experience: not listed (Unverified; confirm). Average admitted GPA: Not found.
 - Exceptional-circumstances route exists. OFFICIAL
 
-Do I meet it? Unclear (likely yes on GPA). CGPA 3.33 (about 66%) is above 3.0 if the BAIUST 4.0 scale is treated as a 4.0 scale, but the last-two-years GPA via the university worksheet and B-level prerequisite courses must be confirmed.
+Do I meet it? Unclear (likely yes on GPA). CGPA 3.33 is above 3.0 if the BAIUST 4.0 scale is treated as a 4.0 scale, but the last-two-years GPA via the university worksheet and B-level prerequisite courses must be confirmed.
 
 ## 4. English
 
